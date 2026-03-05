@@ -62,10 +62,16 @@ export function HeroSlider() {
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
-        <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-800 ring-1 ring-emerald-100">
-          <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-          Entiende tu dinero en 5 minutos al día
-        </span>
+        <div className="space-y-2">
+          <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-800 ring-1 ring-emerald-100">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+            App educativa sobre finanzas personales
+          </span>
+          <p className="text-[11px] text-slate-500 sm:text-xs">
+            No gestionamos inversiones. No conectamos con bancos. No tocamos tu
+            dinero ni damos recomendaciones de inversión.
+          </p>
+        </div>
 
         <div className="relative max-w-xl overflow-hidden min-h-[11rem] sm:min-h-[12.5rem]">
           {slides.map((slide, index) => {

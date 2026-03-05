@@ -4,6 +4,8 @@ import { HeroSlider } from "../components/HeroSlider";
 import { Navbar } from "../components/Navbar";
 import { Section } from "../components/Section";
 import { DownloadButtons } from "../components/DownloadButtons";
+import { TrustSection } from "../components/TrustSection";
+import { Disclaimer } from "../components/Disclaimer";
 
 export default function Home() {
   return (
@@ -12,6 +14,8 @@ export default function Home() {
 
       <main className="pb-16">
         <HeroSlider />
+
+        <TrustSection />
 
         <Section
           id="primer-logro"
@@ -153,6 +157,24 @@ export default function Home() {
         </Section>
 
         <Section
+          id="desconfianza"
+          eyebrow="Hablemos claro"
+          title="Sabemos que hablar de dinero genera desconfianza."
+          description="Cuando se trata de dinero, es normal ser escéptico. FinancesCool no intenta convencerte de invertir en nada."
+        >
+          <div className="mx-auto max-w-2xl space-y-3 text-left text-sm text-slate-700">
+            <p>
+              Nuestro objetivo es mucho más simple: ayudarte a entender cómo
+              funciona el dinero para que puedas tomar tus propias decisiones
+              con más claridad y calma.
+            </p>
+            <p className="font-medium text-slate-800">
+              No vendemos inversiones. No gestionamos dinero. Solo enseñamos.
+            </p>
+          </div>
+        </Section>
+
+        <Section
           id="confianza"
           eyebrow="Confianza y seguridad"
           title="Educación primero. Nada de promesas raras."
@@ -199,6 +221,7 @@ export default function Home() {
                 Disponible en iOS y Android. Algunas funciones avanzadas llegarán
                 primero a un sistema y luego al otro.
               </p>
+              <Disclaimer className="max-w-md" />
             </div>
             <div className="flex flex-col items-center gap-3 rounded-2xl border border-dashed border-slate-200 bg-slate-50/80 px-6 py-5 text-center text-xs text-slate-500">
               <span className="font-semibold text-slate-700">
